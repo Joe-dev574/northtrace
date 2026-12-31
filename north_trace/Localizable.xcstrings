@@ -1,0 +1,3947 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "- One line for each thing that must be true" : {
+
+    },
+    ", over the App Store's limit" : {
+
+    },
+    "“%@” and the %lld items that went with it will be deleted for good. This can't be undone." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "“%1$@” and the %#@items@ that went with it will be deleted for good. This can’t be undone."
+          },
+          "substitutions" : {
+            "items" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg item"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg items"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "“%@” will be deleted for good. This can't be undone." : {
+
+    },
+    "**Be brief.** Short lines beat paragraphs; agents follow lists more reliably." : {
+
+    },
+    "**Be specific.** “No third-party dependencies” beats “keep dependencies down”." : {
+
+    },
+    "**Constraints**: hard rules that are never broken." : {
+
+    },
+    "**Conventions**: how code is written: naming, layout, which tools to prefer." : {
+
+    },
+    "**Default**: always there. Plans that don't pick a Constitution follow it. You can rename it, but not move it to the Trash." : {
+
+    },
+    "**Leave out the obvious.** “Write good code” adds nothing." : {
+
+    },
+    "**Preferred Patterns**: the architecture to reach for." : {
+
+    },
+    "**Say why when it matters.** “No Combine: we use async/await everywhere” tells an agent when a rule bends." : {
+
+    },
+    "**Shared**: turn on Shared for one Constitution, and it applies to every plan, read first. Use it for rules that hold everywhere, like “explain trade-offs before writing code”." : {
+
+    },
+    "**Tech Stack**: language, frameworks, platforms and build tools." : {
+
+    },
+    "**Your own**: click + for each stack you work in, for example “Swift and SwiftUI” or “Rust and tokio”. A plan picks one under **Plan Tree** on its page." : {
+
+    },
+    "%@" : {
+
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ · %@ complete" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@ complete"
+          }
+        }
+      }
+    },
+    "%@ (⌘Z)" : {
+
+    },
+    "%@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ connected" : {
+
+    },
+    "%@ didn’t work: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ didn’t work: %2$@"
+          }
+        }
+      }
+    },
+    "%@ done" : {
+
+    },
+    "%@ done, counting its smaller plans" : {
+
+    },
+    "%@ Issues" : {
+
+    },
+    "%@ overall" : {
+
+    },
+    "%@ Plans" : {
+
+    },
+    "%@ Releases" : {
+
+    },
+    "%@, %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@, %3$@"
+          }
+        }
+      }
+    },
+    "%@: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "%@: %@%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@%3$@"
+          }
+        }
+      }
+    },
+    "%@: %lld plans" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@: %#@plans@"
+          },
+          "substitutions" : {
+            "plans" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg plan"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg plans"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld active projects" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld active project"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld active projects"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld attachments" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld attachment"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld attachments"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld characters" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld character"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld characters"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld completed" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld completed"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld completed"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld crashes" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld crash"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld crashes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld days old" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld day old"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld days old"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld decisions" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld decision"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld decisions"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld Done-when lines to tick" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld Done-when line to tick"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld Done-when lines to tick"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld due today" : {
+
+    },
+    "%lld events, %lld tasks" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld events, %2$lld tasks"
+          }
+        }
+      }
+    },
+    "%lld found" : {
+
+    },
+    "%lld hangs" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld hang"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld hangs"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld issues" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld issue"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld issues"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld items" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld item"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld items"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld items will be deleted for good. This can't be undone." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld item will be deleted for good. This can’t be undone."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld items will be deleted for good. This can’t be undone."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld links" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld link"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld links"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld min read" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld min read"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld min read"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld more" : {
+
+    },
+    "%lld new, %lld aging, %lld stale" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld new, %2$lld aging, %3$lld stale"
+          }
+        }
+      }
+    },
+    "%lld notes" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld note"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld notes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld of %lld characters%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld characters%3$@"
+          }
+        }
+      }
+    },
+    "%lld of %lld checked" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld checked"
+          }
+        }
+      }
+    },
+    "%lld of %lld chosen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld chosen"
+          }
+        }
+      }
+    },
+    "%lld of %lld tasks done" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$lld of %#@tasks@ done"
+          },
+          "substitutions" : {
+            "tasks" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg task"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg tasks"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld open" : {
+
+    },
+    "%lld open issues" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld open issue"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld open issues"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld open tasks" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld open task"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld open tasks"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld open tasks across everything" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld open task across everything"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld open tasks across everything"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld overdue" : {
+
+    },
+    "%lld pictures" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld picture"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld pictures"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld plans" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld plan"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld plans"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld rejections" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld rejection"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld rejections"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld tasks" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld task"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld tasks"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld tasks found" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld task found"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld tasks found"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld tasks left before shipping." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld task left before shipping."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld tasks left before shipping."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld tasks left: finish them, then move to Hardening." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld task left: finish it, then move to Hardening."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld tasks left: finish them, then move to Hardening."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld tasks to finish" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld task to finish"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld tasks to finish"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld times using too much processor" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld time using too much processor"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld times using too much processor"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld times writing too much to disk" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld time writing too much to disk"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld times writing too much to disk"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld to sort" : {
+
+    },
+    "%lld words" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld word"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld words"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "1 Day Before" : {
+
+    },
+    "1 Hour Before" : {
+
+    },
+    "5 Minutes Before" : {
+
+    },
+    "15 Minutes Before" : {
+
+    },
+    "30 Minutes Before" : {
+
+    },
+    "A Constitution is a short, plain description of how one stack works and how you like to work on it. Grok reads it through the NorthTrace connector before working on a build plan, so it stops guessing." : {
+
+    },
+    "A few more things, whenever you want them." : {
+
+    },
+    "A few things are still open. Ship anyway, or go back and close them." : {
+
+    },
+    "A large plan can hold smaller ones: set this plan's larger plan here, and its progress counts toward it. The Constitution holds the rules a coding agent follows for this plan." : {
+
+    },
+    "A living document for a feature or version, not a ticket." : {
+
+    },
+    "A note with writing in it keeps its format: rich text or Markdown." : {
+
+    },
+    "A plan picks it under Plan Tree on its page." : {
+
+    },
+    "A problem report" : {
+
+    },
+    "A release is one App Store version: 1.0, 1.0.1, 1.1. Start one with ⇧⌘R; it suggests the next version number and adds the checklist for a first release, an update or a hotfix." : {
+
+    },
+    "About Constitutions" : {
+
+    },
+    "Active Plans" : {
+
+    },
+    "Add" : {
+
+    },
+    "Add ${taskTitle} to NorthTrace" : {
+
+    },
+    "Add a Checklist Item" : {
+
+    },
+    "Add a Phase" : {
+
+    },
+    "Add a Plan" : {
+
+    },
+    "Add a Task" : {
+
+    },
+    "Add a task, then press Return" : {
+
+    },
+    "Add an item, then press Return" : {
+
+    },
+    "Add build plans first" : {
+
+    },
+    "Add Checklist" : {
+
+    },
+    "Add Comment…" : {
+
+    },
+    "Add Item" : {
+
+    },
+    "Add Link…" : {
+
+    },
+    "Add Phase" : {
+
+    },
+    "Add Plan" : {
+
+    },
+    "Add Tag" : {
+
+    },
+    "Add Task" : {
+
+    },
+    "Add Task to Calendar" : {
+
+    },
+    "Add the %@ Checklist" : {
+
+    },
+    "Add the build plans this version ships; their titles can draft the What's New text." : {
+
+    },
+    "Add to Calendar" : {
+
+    },
+    "Add to Project" : {
+
+    },
+    "Add to Today" : {
+
+    },
+    "Added “%@” to NorthTrace." : {
+
+    },
+    "Adds %lld checklist items for this kind of release." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Adds %lld checklist item for this kind of release."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Adds %lld checklist items for this kind of release."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Adds a task to NorthTrace." : {
+
+    },
+    "aging" : {
+
+    },
+    "Alert" : {
+
+    },
+    "All clear: no rejections, urgent issues or overdue dates." : {
+
+    },
+    "All Projects" : {
+
+    },
+    "All Tasks, Upcoming (the next 7 days), Overdue and Flagged show your tasks at a glance." : {
+
+    },
+    "All-day" : {
+
+    },
+    "Allow Grok to Use NorthTrace" : {
+
+    },
+    "Allow NorthTrace under Privacy & Security ▸ Calendars in System Settings, then turn this on again." : {
+
+    },
+    "Allow NorthTrace under Privacy & Security ▸ Reminders in System Settings, then turn this on again." : {
+
+    },
+    "Alternatives Considered" : {
+
+    },
+    "An example" : {
+
+    },
+    "Another Constitution already has this name." : {
+
+    },
+    "Answered one? Start its line with - [x] and it no longer counts as open." : {
+
+    },
+    "Anything worth remembering about how this build is going…" : {
+
+    },
+    "App Review" : {
+
+    },
+    "App Review Submission" : {
+
+    },
+    "App Store Checklist" : {
+
+    },
+    "Appearance" : {
+
+    },
+    "Apple Calendar" : {
+
+    },
+    "Apple Reminders" : {
+
+    },
+    "Apple's Message" : {
+
+    },
+    "Applies to every plan, read before the plan's own Constitution or the Default." : {
+
+    },
+    "Archive" : {
+
+    },
+    "Archive Project" : {
+
+    },
+    "Asking for access to Calendar…" : {
+
+    },
+    "Asking for access to Reminders…" : {
+
+    },
+    "At Time of Event" : {
+
+    },
+    "Attach a Note" : {
+
+    },
+    "Attach a recent note as supporting material" : {
+
+    },
+    "Attach Note" : {
+
+    },
+    "Attachment" : {
+
+    },
+    "Attachments" : {
+
+    },
+    "Back" : {
+
+    },
+    "Back to In Review" : {
+
+    },
+    "Backlinks" : {
+
+    },
+    "Beta feedback and App Review rejections turned into issues show up here." : {
+
+    },
+    "Build" : {
+
+    },
+    "Build %@, submitted %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Build %1$@, submitted %2$@"
+          }
+        }
+      }
+    },
+    "Build %@, submitted %@, answered %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Build %1$@, submitted %2$@, answered %3$@"
+          }
+        }
+      }
+    },
+    "Build Plans" : {
+
+    },
+    "Build Plans in This Release" : {
+
+    },
+    "Build plans, issues and decisions" : {
+
+    },
+    "Build the plan phase by phase. Write a phase's goal and Done when before starting it; tick its Done-when lines with - [x] and finish its tasks to complete it." : {
+
+    },
+    "Built in %lld days" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Built in %lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Built in %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Calendar" : {
+
+    },
+    "Calendar didn't answer" : {
+
+    },
+    "Calendar didn't save the change. Try again, or change it in Calendar." : {
+
+    },
+    "Calendar didn't save the event. Try again, or add it in Calendar." : {
+
+    },
+    "Calendar is off on this Mac (Settings ▸ Calendar), so the task waits here until it's turned on." : {
+
+    },
+    "Calendar is off on this Mac, so only tasks due are shown. Turn it on in Settings ▸ Calendar to see your events." : {
+
+    },
+    "Calendar is off on this Mac. Turn it on in Settings ▸ Calendar to add events." : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Capture" : {
+
+    },
+    "Captured %@" : {
+
+    },
+    "Captured %@ on %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Captured %1$@ on %2$@"
+          }
+        }
+      }
+    },
+    "Captures" : {
+
+    },
+    "Change Color" : {
+
+    },
+    "Change Constitution" : {
+
+    },
+    "Change Due Date" : {
+
+    },
+    "Change Kind" : {
+
+    },
+    "Change Note Type" : {
+
+    },
+    "Change Outcome" : {
+
+    },
+    "Change Parent Plan" : {
+
+    },
+    "Change Phase" : {
+
+    },
+    "Change Priority" : {
+
+    },
+    "Change Severity" : {
+
+    },
+    "Change Stage" : {
+
+    },
+    "Change Status" : {
+
+    },
+    "Change Target Date" : {
+
+    },
+    "Change Tech Debt" : {
+
+    },
+    "Change the plan's project" : {
+
+    },
+    "Change the plan's stage" : {
+
+    },
+    "Change the plan's stage, or move it to the Trash" : {
+
+    },
+    "Change the release's stage, or mark it released" : {
+
+    },
+    "Change Type" : {
+
+    },
+    "Change whether this decision is still followed" : {
+
+    },
+    "Changes you make here appear on your other devices, and theirs appear here." : {
+
+    },
+    "Check Item" : {
+
+    },
+    "Checklist" : {
+
+    },
+    "Checkpoint clear: finish the phase." : {
+
+    },
+    "Choose" : {
+
+    },
+    "Choose a Date" : {
+
+    },
+    "Choose a Topic" : {
+
+    },
+    "Choose an item from the list to see it here." : {
+
+    },
+    "Choose where to put the plan's folder of Markdown files." : {
+
+    },
+    "Clear all diagnostics?" : {
+
+    },
+    "Clear Diagnostics" : {
+
+    },
+    "Clear Due Date" : {
+
+    },
+    "Click + to write the rules a coding agent follows for one stack." : {
+
+    },
+    "Close" : {
+
+    },
+    "Closed after %lld days" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Closed after %lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Closed after %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Color" : {
+
+    },
+    "Commit" : {
+
+    },
+    "Complete" : {
+
+    },
+    "Complete Task" : {
+
+    },
+    "Compose notes are like a letter: headings, lists, checklists and pictures you paste or drop in." : {
+
+    },
+    "Constitution" : {
+
+    },
+    "Constitutions" : {
+
+    },
+    "Constraints" : {
+
+    },
+    "Continue" : {
+
+    },
+    "Conventions" : {
+
+    },
+    "Copied" : {
+
+    },
+    "Copies a Terminal command that includes your token" : {
+
+    },
+    "Copy as Markdown" : {
+
+    },
+    "Copy as Plain Text" : {
+
+    },
+    "Copy Release Notes" : {
+
+    },
+    "Copy Release Notes with Internal Notes" : {
+
+    },
+    "Copy Setup" : {
+
+    },
+    "Copy the plan as Markdown, or save it as files for a coding agent" : {
+
+    },
+    "Copy the release notes, or move the release to the Trash" : {
+
+    },
+    "Copy, share or print this note" : {
+
+    },
+    "Couldn't export diagnostics" : {
+
+    },
+    "Couldn't Save the Package" : {
+
+    },
+    "Create" : {
+
+    },
+    "Create %lld Tasks" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Create %lld Task"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Create %lld Tasks"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Create Issue" : {
+
+    },
+    "Create Issue from Rejection" : {
+
+    },
+    "Create Note" : {
+
+    },
+    "Create Note from Task" : {
+
+    },
+    "Create Plan" : {
+
+    },
+    "Create Release" : {
+
+    },
+    "Create Tasks" : {
+
+    },
+    "Created %@" : {
+
+    },
+    "Daily notes are always Notes." : {
+
+    },
+    "Day" : {
+
+    },
+    "Dealt With" : {
+
+    },
+    "Decided %@" : {
+
+    },
+    "Decision" : {
+
+    },
+    "Decisions" : {
+
+    },
+    "Decisions in Effect" : {
+
+    },
+    "Default" : {
+
+    },
+    "Delete “%@”?" : {
+
+    },
+    "Delete Event" : {
+
+    },
+    "Delete Event…" : {
+
+    },
+    "Delete everything in the Trash for good" : {
+
+    },
+    "Delete for good?" : {
+
+    },
+    "Delete Now" : {
+
+    },
+    "Delete Now…" : {
+
+    },
+    "Deletes in %lld days" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Deletes in %lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Deletes in %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Deletes today" : {
+
+    },
+    "Deletes tomorrow" : {
+
+    },
+    "Details" : {
+
+    },
+    "Dev" : {
+
+    },
+    "Diagnostics" : {
+
+    },
+    "Discard Capture" : {
+
+    },
+    "Done" : {
+
+    },
+    "Done %@" : {
+
+    },
+    "Done When" : {
+
+    },
+    "Draft from Plans" : {
+
+    },
+    "Draft What's New" : {
+
+    },
+    "Drag to move; click to edit" : {
+
+    },
+    "Due" : {
+
+    },
+    "Due %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Due %1$@, %2$@"
+          }
+        }
+      }
+    },
+    "Due date" : {
+
+    },
+    "Due Date" : {
+
+    },
+    "Due date, like “tomorrow 3pm”" : {
+
+    },
+    "Due dates in your own words, and lists that show what needs you." : {
+
+    },
+    "Due Today" : {
+
+    },
+    "Duplicate" : {
+
+    },
+    "Duplicate Note" : {
+
+    },
+    "Duplicate Task" : {
+
+    },
+    "Each App Store version of %@, the first release and then every update and hotfix, becomes a step on this timeline." : {
+
+    },
+    "Each theme has a light and a dark look. NorthTrace follows your Mac's appearance, set in System Settings ▸ Appearance." : {
+
+    },
+    "Edit ▸ Undo takes back any change, and the Trash keeps what you delete for 7 days." : {
+
+    },
+    "Edit Details…" : {
+
+    },
+    "Edit Event" : {
+
+    },
+    "Empty the Trash?" : {
+
+    },
+    "Empty Trash" : {
+
+    },
+    "Ends" : {
+
+    },
+    "Event Title" : {
+
+    },
+    "Every issue here is resolved. Turn on Show Resolved in the filter menu to see them." : {
+
+    },
+    "Every issue is already linked to a decision" : {
+
+    },
+    "Every note is already attached" : {
+
+    },
+    "Export" : {
+
+    },
+    "Export Diagnostics…" : {
+
+    },
+    "File" : {
+
+    },
+    "File notes and tasks in folders and projects. A project's page shows everything that belongs to it." : {
+
+    },
+    "Fill In Before Shipping" : {
+
+    },
+    "Fill in the required sections and finish every phase before shipping." : {
+
+    },
+    "Filter" : {
+
+    },
+    "Filter Decisions" : {
+
+    },
+    "Filter Issues" : {
+
+    },
+    "Filter Notes" : {
+
+    },
+    "Filter Plans" : {
+
+    },
+    "Filter Releases" : {
+
+    },
+    "Filter Tasks" : {
+
+    },
+    "Filter Tech Debt" : {
+
+    },
+    "Find Anything" : {
+
+    },
+    "Finish" : {
+
+    },
+    "Finish Phase" : {
+
+    },
+    "Finish the current phase first" : {
+
+    },
+    "Finish the earlier phases first" : {
+
+    },
+    "Flag" : {
+
+    },
+    "Flag a task (right-click it) to keep it in view here." : {
+
+    },
+    "Flagged" : {
+
+    },
+    "Folder" : {
+
+    },
+    "Folders" : {
+
+    },
+    "For example, 2.1, 5.1.1" : {
+
+    },
+    "For example, Rust and tokio" : {
+
+    },
+    "For example, Swift and SwiftUI" : {
+
+    },
+    "For example, v1.2 Dev Module" : {
+
+    },
+    "For Grok in Terminal and Grok in Xcode. Paste it into Terminal and press Return, then start a new conversation." : {
+
+    },
+    "Found During Plan" : {
+
+    },
+    "Found in “%@”. Choose the ones to make, and which go to Reminders." : {
+
+    },
+    "From Plan" : {
+
+    },
+    "Get Started" : {
+
+    },
+    "Give a note this tag in its inspector, or drag a note onto the tag in the sidebar." : {
+
+    },
+    "Give the task a due date to see it in Calendar." : {
+
+    },
+    "Go back" : {
+
+    },
+    "Go to %@" : {
+
+    },
+    "Go to Anything…" : {
+
+    },
+    "Go to Build Plans" : {
+
+    },
+    "Go to it on this page" : {
+
+    },
+    "Go to Releases" : {
+
+    },
+    "Go to Today" : {
+
+    },
+    "Goal" : {
+
+    },
+    "Goes to the NorthTrace list in Reminders" : {
+
+    },
+    "Good afternoon" : {
+
+    },
+    "Good evening" : {
+
+    },
+    "Good morning" : {
+
+    },
+    "Grok" : {
+
+    },
+    "Grok asked for a tool NorthTrace doesn’t have: %@" : {
+
+    },
+    "Grok can reach NorthTrace only while NorthTrace is open. The connection stays on this Mac and needs a secret token, so nothing else on your network can use it." : {
+
+    },
+    "Grok can read and help with your work through Settings ▸ Grok. It's optional, stays on this Mac, and is off until you turn it on." : {
+
+    },
+    "Grok can’t reach NorthTrace until you copy and run the setup again." : {
+
+    },
+    "Guideline %@, version %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Guideline %1$@, version %2$@, %3$@"
+          }
+        }
+      }
+    },
+    "Guidelines" : {
+
+    },
+    "Hard rules that are never broken." : {
+
+    },
+    "Hardening checklist %lld of %lld: tick it off, then ship." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Hardening checklist %1$lld of %2$lld: tick it off, then ship."
+          }
+        }
+      }
+    },
+    "Has smaller plans" : {
+
+    },
+    "Helix reads every Reminders list, so while Helix's own Reminders sync is on it will copy these reminders into Helix. Turn it off in Helix first." : {
+
+    },
+    "Help" : {
+
+    },
+    "Hide Inspector" : {
+
+    },
+    "History" : {
+
+    },
+    "How code is written here." : {
+
+    },
+    "iCloud" : {
+
+    },
+    "iCloud & Data" : {
+
+    },
+    "iCloud sync couldn't start" : {
+
+    },
+    "Ideas, issues, inspiration and notes you capture on your iPhone or iPad wait here until you turn them into tasks, notes, build plans or issues." : {
+
+    },
+    "If you build software, the Dev module keeps build plans, issues, decisions and releases. It's optional: skip it if you don't." : {
+
+    },
+    "In %@" : {
+
+    },
+    "Include note text in Spotlight" : {
+
+    },
+    "Inside %@" : {
+
+    },
+    "Internal Notes" : {
+
+    },
+    "Investigating" : {
+
+    },
+    "Issue" : {
+
+    },
+    "Issues" : {
+
+    },
+    "It isn't documentation. Keep it to the rules someone new would get wrong." : {
+
+    },
+    "It was moved to the Trash or removed. Restore it from the Trash to open it again." : {
+
+    },
+    "It's deleted from Calendar on all your devices. This can't be undone in NorthTrace." : {
+
+    },
+    "Items" : {
+
+    },
+    "Items are deleted for good %lld days after they're moved to the Trash." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Items are deleted for good %lld day after they’re moved to the Trash."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Items are deleted for good %lld days after they’re moved to the Trash."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Its %lld tasks go with it. Its issues, decisions, notes and release stay where they are." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Its %lld task goes with it. Its issues, decisions, notes and release stay where they are."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Its %lld tasks go with it. Its issues, decisions, notes and release stay where they are."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Its checklist of %lld items and its %lld App Review records go with it. Its build plans and issues stay where they are." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Its checklist of %#@items@ and its %#@reviews@ go with it. Its build plans and issues stay where they are."
+          },
+          "substitutions" : {
+            "items" : {
+              "argNum" : 1,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg item"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg items"
+                    }
+                  }
+                }
+              }
+            },
+            "reviews" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg App Review record"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "machine_translated",
+                      "value" : "%arg App Review records"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Its checklist of %lld items goes with it. Its build plans and issues stay where they are." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Its checklist of %lld item goes with it. Its build plans and issues stay where they are."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Its checklist of %lld items goes with it. Its build plans and issues stay where they are."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Its issues, decisions, notes and release stay where they are." : {
+
+    },
+    "Its plan stays where it is." : {
+
+    },
+    "Its plan, project, release and decision stay where they are." : {
+
+    },
+    "Keep Mine" : {
+
+    },
+    "Keep Out of Reminders" : {
+
+    },
+    "Keeps your notes, tasks, projects and Dev items the same on every device signed in to your iCloud account. Turning it on or off takes effect the next time you open NorthTrace." : {
+
+    },
+    "Keeps your text here and saves the other version as a separate note." : {
+
+    },
+    "Kept until NorthTrace quits." : {
+
+    },
+    "Kind" : {
+
+    },
+    "Language, frameworks, platforms and build tools." : {
+
+    },
+    "Last synced %@" : {
+
+    },
+    "Learnings" : {
+
+    },
+    "Library" : {
+
+    },
+    "Link a task to make this its event: it goes in the NorthTrace calendar, takes the task's title, and moving it moves the task's due date." : {
+
+    },
+    "Link an Issue This Resolves" : {
+
+    },
+    "Link Decision" : {
+
+    },
+    "Link Issue" : {
+
+    },
+    "Link Plan" : {
+
+    },
+    "Linked Notes" : {
+
+    },
+    "Linked Plans" : {
+
+    },
+    "Links" : {
+
+    },
+    "Location or Video Call" : {
+
+    },
+    "Log an issue in this project. Click the arrow for something else." : {
+
+    },
+    "Log an issue you'll come back to: what broke, what you tried, half-known causes (⇧⌘I)." : {
+
+    },
+    "Log Issue" : {
+
+    },
+    "Log Issue…" : {
+
+    },
+    "Log it before you forget what broke." : {
+
+    },
+    "Logged %@" : {
+
+    },
+    "Looking Back" : {
+
+    },
+    "macOS gives these reports to NorthTrace about once a day, so a crash can take a day to appear. Up to %lld are kept; the oldest go first." : {
+
+    },
+    "macOS's Calendar service didn't respond. Quit and reopen NorthTrace, then try again." : {
+
+    },
+    "macOS's Reminders service didn't respond. Quit and reopen NorthTrace, then try again." : {
+
+    },
+    "Made a new token" : {
+
+    },
+    "Make “%@”" : {
+
+    },
+    "Make %@" : {
+
+    },
+    "Make %@ (Suggested)" : {
+
+    },
+    "Make a full task from this one, with a due date and a place in Today" : {
+
+    },
+    "Make a new token?" : {
+
+    },
+    "Make a note here with New Note, or drag notes onto this folder in the sidebar." : {
+
+    },
+    "Make a project to group tasks, notes and folders (⌃⌘P)" : {
+
+    },
+    "Make a task here with New Task." : {
+
+    },
+    "Make Full Task" : {
+
+    },
+    "Make New Token" : {
+
+    },
+    "Make New Token…" : {
+
+    },
+    "Make Shared" : {
+
+    },
+    "Make this task" : {
+
+    },
+    "Makes a note in NorthTrace and opens it." : {
+
+    },
+    "Mark a question answered by starting its line with - [x]." : {
+
+    },
+    "Mark Approved" : {
+
+    },
+    "Mark as done" : {
+
+    },
+    "Mark as Done" : {
+
+    },
+    "Mark as not done" : {
+
+    },
+    "Mark as Not Done" : {
+
+    },
+    "Mark as Replaced" : {
+
+    },
+    "Mark as Tech Debt" : {
+
+    },
+    "Mark Not Released" : {
+
+    },
+    "Mark Rejected…" : {
+
+    },
+    "Mark Released" : {
+
+    },
+    "Mark this phase done" : {
+
+    },
+    "Markdown…" : {
+
+    },
+    "Missing:" : {
+
+    },
+    "Month" : {
+
+    },
+    "Move “%@” to the Trash?" : {
+
+    },
+    "Move Earlier" : {
+
+    },
+    "Move Later" : {
+
+    },
+    "Move or remove this phase. Its tasks stay in the plan." : {
+
+    },
+    "Move Phase" : {
+
+    },
+    "Move to Folder" : {
+
+    },
+    "Move to Hardening" : {
+
+    },
+    "Move to Project" : {
+
+    },
+    "Move to Trash" : {
+
+    },
+    "Move to Trash…" : {
+
+    },
+    "Name" : {
+
+    },
+    "Name the next phase, then press Return" : {
+
+    },
+    "Navigation" : {
+
+    },
+    "Need a due date or a reminder? Choose Make Full Task: it appears in Today and your task lists, and stays ticked in step with this one." : {
+
+    },
+    "Needs Attention" : {
+
+    },
+    "new" : {
+
+    },
+    "New" : {
+
+    },
+    "New Build Plan" : {
+
+    },
+    "New Build Plan (⇧⌘P)" : {
+
+    },
+    "New Constitution" : {
+
+    },
+    "New Decision" : {
+
+    },
+    "New Decision (⇧⌘D)" : {
+
+    },
+    "New Decision…" : {
+
+    },
+    "New Event" : {
+
+    },
+    "New Folder" : {
+
+    },
+    "New Folder (⇧⌘N) or New Project (⌃⌘P)" : {
+
+    },
+    "New Folder in Project…" : {
+
+    },
+    "New Folder or Project" : {
+
+    },
+    "New Folder…" : {
+
+    },
+    "New Issue" : {
+
+    },
+    "New Issue (⇧⌘I)" : {
+
+    },
+    "New Issue…" : {
+
+    },
+    "New Note" : {
+
+    },
+    "New note in %@. Click the arrow to choose its type." : {
+
+    },
+    "New note in this project. Click the arrow for a task or another kind of note." : {
+
+    },
+    "New note with this tag. Click the arrow for a task or another kind of note." : {
+
+    },
+    "New note. Click the arrow to choose its type." : {
+
+    },
+    "New Plan" : {
+
+    },
+    "New Plan…" : {
+
+    },
+    "New Project" : {
+
+    },
+    "New Project…" : {
+
+    },
+    "New Release" : {
+
+    },
+    "New Release (⇧⌘R)" : {
+
+    },
+    "New release of this project. Click the arrow for something else." : {
+
+    },
+    "New Release…" : {
+
+    },
+    "New Subfolder…" : {
+
+    },
+    "New Tag" : {
+
+    },
+    "New Tag…" : {
+
+    },
+    "New Task" : {
+
+    },
+    "New task in this project. Click the arrow for a note, issue or release instead." : {
+
+    },
+    "New task with this tag. Click the arrow for a note instead." : {
+
+    },
+    "New Task…" : {
+
+    },
+    "New tasks can't be overdue; make one in All Tasks" : {
+
+    },
+    "New today" : {
+
+    },
+    "New Window" : {
+
+    },
+    "New: under %lld days. Aging: under %lld days. Stale: older." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "New: under %1$lld days. Aging: under %2$lld days. Stale: older."
+          }
+        }
+      }
+    },
+    "Newest First" : {
+
+    },
+    "Next" : {
+
+    },
+    "Next Day" : {
+
+    },
+    "Next Month" : {
+
+    },
+    "Next: %@" : {
+
+    },
+    "No additional text" : {
+
+    },
+    "No Build Plans" : {
+
+    },
+    "No Constitutions" : {
+
+    },
+    "No date" : {
+
+    },
+    "No debt flagged." : {
+
+    },
+    "No Decisions" : {
+
+    },
+    "No decisions recorded. Record one with ⇧⌘D." : {
+
+    },
+    "No Flagged Tasks" : {
+
+    },
+    "No Folder" : {
+
+    },
+    "No guideline cited, version %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "No guideline cited, version %1$@, %2$@"
+          }
+        }
+      }
+    },
+    "No Issues" : {
+
+    },
+    "No Larger Plan" : {
+
+    },
+    "No longer available" : {
+
+    },
+    "No Matching Plans" : {
+
+    },
+    "No Notes in This Folder" : {
+
+    },
+    "No Notes with This Tag" : {
+
+    },
+    "No Notes Yet" : {
+
+    },
+    "No Open Issues" : {
+
+    },
+    "No open issues." : {
+
+    },
+    "No other decision is in effect" : {
+
+    },
+    "No Phase" : {
+
+    },
+    "No plans are being built or hardened." : {
+
+    },
+    "No plans match this filter. Choose Show All, or All Projects in the filter menu." : {
+
+    },
+    "No plans to add" : {
+
+    },
+    "No Project" : {
+
+    },
+    "No projects yet. Add one in the sidebar." : {
+
+    },
+    "No Releases" : {
+
+    },
+    "No releases in progress. Start one with ⇧⌘R in Releases." : {
+
+    },
+    "No Releases Yet" : {
+
+    },
+    "No reports yet" : {
+
+    },
+    "No tags yet" : {
+
+    },
+    "No tags yet. Tags gather notes and tasks on one subject, wherever they're filed." : {
+
+    },
+    "No Tasks Here" : {
+
+    },
+    "No Tasks Yet" : {
+
+    },
+    "No tasks yet. Add one with +, and it's linked to this note and its project." : {
+
+    },
+    "No Tech Debt" : {
+
+    },
+    "No words, just what's attached." : {
+
+    },
+    "None" : {
+
+    },
+    "NorthTrace" : {
+
+    },
+    "NorthTrace can't reach Calendar. Allow it in System Settings ▸ Privacy & Security ▸ Calendars." : {
+
+    },
+    "NorthTrace can't reach Reminders. Allow it in System Settings ▸ Privacy & Security ▸ Reminders." : {
+
+    },
+    "NorthTrace couldn't open your library. Open NorthTrace to see why." : {
+
+    },
+    "NorthTrace couldn't read it. Check that the file is downloaded and try again." : {
+
+    },
+    "NorthTrace Diagnostics %@" : {
+
+    },
+    "NorthTrace didn't recognise a date there. Try “tomorrow 3pm” or “May 15”." : {
+
+    },
+    "NorthTrace Help" : {
+
+    },
+    "NorthTrace is using this Mac's copy of your data. Reason: %@" : {
+
+    },
+    "NorthTrace isn't allowed to use Calendar" : {
+
+    },
+    "NorthTrace isn't allowed to use Reminders" : {
+
+    },
+    "NorthTrace keeps these reports on this Mac and never sends them anywhere. An exported file holds technical details about NorthTrace and this Mac; share it only with people you trust." : {
+
+    },
+    "NorthTrace syncs through your own iCloud account. It has no servers of its own." : {
+
+    },
+    "Not Tech Debt" : {
+
+    },
+    "Note that build %@ was sent to App Review" : {
+
+    },
+    "Note title" : {
+
+    },
+    "Notes" : {
+
+    },
+    "Notes hold your writing: rich text with pictures, or Markdown. Make one with New Note." : {
+
+    },
+    "Notes you started today" : {
+
+    },
+    "Notes you write will show here. Make one with New Note in Notes." : {
+
+    },
+    "Nothing Coming Up" : {
+
+    },
+    "Nothing is left open. Check the Done-when lines, then ship." : {
+
+    },
+    "Nothing links here yet. Type [[ in another note, or in a plan, issue or decision, and choose this note to link to it." : {
+
+    },
+    "Nothing on your calendar today." : {
+
+    },
+    "Nothing Overdue" : {
+
+    },
+    "Nothing selected" : {
+
+    },
+    "Nothing to Sort" : {
+
+    },
+    "Nothing yet. Once Grok is set up, ask it something like “What’s in NorthTrace today?”" : {
+
+    },
+    "Off" : {
+
+    },
+    "Off on this Mac" : {
+
+    },
+    "OK" : {
+
+    },
+    "Oldest First" : {
+
+    },
+    "On" : {
+
+    },
+    "On, waiting for Grok" : {
+
+    },
+    "One App Store version of a project." : {
+
+    },
+    "One for each stack you work in." : {
+
+    },
+    "One per stack, one Shared" : {
+
+    },
+    "Open" : {
+
+    },
+    "Open %@" : {
+
+    },
+    "open %lld days" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "open %lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "open %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Open %lld days" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Open %lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Open %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Open All" : {
+
+    },
+    "Open all: %@" : {
+
+    },
+    "Open Calendar" : {
+
+    },
+    "Open Full Task" : {
+
+    },
+    "Open in New Window" : {
+
+    },
+    "Open in Quick Look" : {
+
+    },
+    "Open Issues" : {
+
+    },
+    "Open NorthTrace Help" : {
+
+    },
+    "Open Project" : {
+
+    },
+    "Open Settings" : {
+
+    },
+    "Open System Settings" : {
+
+    },
+    "Open Task" : {
+
+    },
+    "Open the full task made from this one" : {
+
+    },
+    "Open the whole list" : {
+
+    },
+    "Open today's note, started with yesterday's wins and today's tasks" : {
+
+    },
+    "Opens a project's page in NorthTrace." : {
+
+    },
+    "Opens in Quick Look" : {
+
+    },
+    "Opens NorthTrace to Today." : {
+
+    },
+    "Opens the task" : {
+
+    },
+    "Order" : {
+
+    },
+    "Order the timeline" : {
+
+    },
+    "Outcome" : {
+
+    },
+    "Overdue" : {
+
+    },
+    "Page %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Page %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Part of" : {
+
+    },
+    "Part of %@" : {
+
+    },
+    "Paste Apple's message as it came" : {
+
+    },
+    "Pause" : {
+
+    },
+    "Pause Plan" : {
+
+    },
+    "Performance for the day" : {
+
+    },
+    "Phase" : {
+
+    },
+    "Phase %lld" : {
+
+    },
+    "Phase %lld: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Phase %1$lld: %2$@"
+          }
+        }
+      }
+    },
+    "Phase Actions" : {
+
+    },
+    "Phases" : {
+
+    },
+    "Pick a topic on the left, or search for a word." : {
+
+    },
+    "Pick one of eight themes in Settings ▸ Appearance. Choose Help ▸ Welcome to NorthTrace to see this tour again." : {
+
+    },
+    "Pictures" : {
+
+    },
+    "Pictures go with the capture when you make a note, or into a note of their own for an issue." : {
+
+    },
+    "Pin" : {
+
+    },
+    "Pin Note" : {
+
+    },
+    "Pinned" : {
+
+    },
+    "Plain Text…" : {
+
+    },
+    "Plan" : {
+
+    },
+    "Plan Tree" : {
+
+    },
+    "Plans in Progress" : {
+
+    },
+    "Plans that follow it will follow the Default instead. You can undo this, or restore it from the Trash for %lld days." : {
+
+    },
+    "Port %@ is in use. Is another copy of NorthTrace running?" : {
+
+    },
+    "Preferred Patterns" : {
+
+    },
+    "Press ⌘K to go to any note, task, project or action by typing a few letters." : {
+
+    },
+    "Previous" : {
+
+    },
+    "Previous Day" : {
+
+    },
+    "Previous Month" : {
+
+    },
+    "Print…" : {
+
+    },
+    "Priority" : {
+
+    },
+    "Privacy" : {
+
+    },
+    "Private, never published" : {
+
+    },
+    "Problem" : {
+
+    },
+    "Project" : {
+
+    },
+    "Projects" : {
+
+    },
+    "Projects group related notes and tasks. Make one with New Project in the sidebar (⌃⌘P)." : {
+
+    },
+    "Public, shown on the App Store" : {
+
+    },
+    "Pull Request" : {
+
+    },
+    "Put Back in Effect" : {
+
+    },
+    "Put this plan in a project" : {
+
+    },
+    "Quit and reopen NorthTrace to finish the change." : {
+
+    },
+    "Ready to ship" : {
+
+    },
+    "Ready to Ship?" : {
+
+    },
+    "Received %@" : {
+
+    },
+    "Recent Activity" : {
+
+    },
+    "Recent Learnings" : {
+
+    },
+    "Recent Notes" : {
+
+    },
+    "Recently Released" : {
+
+    },
+    "Record a decision you'd forget in three months: the approach you chose, what you turned down, the trade-off (⇧⌘D)." : {
+
+    },
+    "Record Decision" : {
+
+    },
+    "Record each submission to App Review. If it's rejected, note the guideline and Apple's message, then resubmit; the whole history stays here." : {
+
+    },
+    "Record Submission" : {
+
+    },
+    "Record the why: future you will thank you." : {
+
+    },
+    "Redo" : {
+
+    },
+    "Refused a request from a web page or another address" : {
+
+    },
+    "Refused a request with a wrong or missing token" : {
+
+    },
+    "Rejected before: double-check these" : {
+
+    },
+    "Rejection" : {
+
+    },
+    "Related Notes" : {
+
+    },
+    "Release" : {
+
+    },
+    "Release By" : {
+
+    },
+    "Released %@" : {
+
+    },
+    "Releases" : {
+
+    },
+    "Releases in Progress" : {
+
+    },
+    "Reminders" : {
+
+    },
+    "Reminders didn't answer" : {
+
+    },
+    "Reminders sync is off on this Mac, so tasks sent to Reminders wait until it's turned on." : {
+
+    },
+    "Reminders sync is off on this Mac, so the task waits here until it's turned on." : {
+
+    },
+    "Remove" : {
+
+    },
+    "Remove Attachment" : {
+
+    },
+    "Remove Flag" : {
+
+    },
+    "Remove from Calendar" : {
+
+    },
+    "Remove from Release" : {
+
+    },
+    "Remove from this release" : {
+
+    },
+    "Remove Item" : {
+
+    },
+    "Remove Phase" : {
+
+    },
+    "Remove Plan" : {
+
+    },
+    "Remove Tag" : {
+
+    },
+    "Rename" : {
+
+    },
+    "Rename Folder" : {
+
+    },
+    "Rename Project" : {
+
+    },
+    "Reopen" : {
+
+    },
+    "Reopen Issue" : {
+
+    },
+    "Reopen Phase" : {
+
+    },
+    "Reopen Plan" : {
+
+    },
+    "Reopen Task" : {
+
+    },
+    "Reorder Notes" : {
+
+    },
+    "Reorder Projects" : {
+
+    },
+    "Reorder Tasks" : {
+
+    },
+    "Replace What's New?" : {
+
+    },
+    "Replace with Plan Titles" : {
+
+    },
+    "Replaced by" : {
+
+    },
+    "Replaced by %@" : {
+
+    },
+    "Replaces %@" : {
+
+    },
+    "Reports appear here after NorthTrace crashes or stops responding, and once a day for performance." : {
+
+    },
+    "Reports on This Mac" : {
+
+    },
+    "Required before building and shipping" : {
+
+    },
+    "Required sections still empty" : {
+
+    },
+    "Required, still empty" : {
+
+    },
+    "Resolution" : {
+
+    },
+    "Resolve" : {
+
+    },
+    "Resolve Issue" : {
+
+    },
+    "Resolved" : {
+
+    },
+    "Resolved %@" : {
+
+    },
+    "Resolved by Decision" : {
+
+    },
+    "Resolves Issues" : {
+
+    },
+    "Restore" : {
+
+    },
+    "Restoring it brings back the %lld items that went with it." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Restoring it brings back the %lld item that went with it."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Restoring it brings back the %lld items that went with it."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Resume Building" : {
+
+    },
+    "Review Tasks" : {
+
+    },
+    "Review the tasks found in this note (lines like “>tomorrow call Sam” and unticked checklist items) before making them" : {
+
+    },
+    "Rich Text…" : {
+
+    },
+    "Save" : {
+
+    },
+    "Save as Spec-Kit Package…" : {
+
+    },
+    "Save Here" : {
+
+    },
+    "Saved Today" : {
+
+    },
+    "Search" : {
+
+    },
+    "Search Everything" : {
+
+    },
+    "Search Help" : {
+
+    },
+    "Search looks through the titles and words of every note and task." : {
+
+    },
+    "Search Plans, Issues, Decisions, Releases" : {
+
+    },
+    "Search Project" : {
+
+    },
+    "Search Tag" : {
+
+    },
+    "Search Tasks and Notes" : {
+
+    },
+    "Select All" : {
+
+    },
+    "Select None" : {
+
+    },
+    "Send the tasks you choose to Apple Reminders. It's off until you turn it on in Settings ▸ Reminders." : {
+
+    },
+    "Send to Reminders" : {
+
+    },
+    "Set Up Grok" : {
+
+    },
+    "Severity" : {
+
+    },
+    "Share" : {
+
+    },
+    "Share as File" : {
+
+    },
+    "Shared" : {
+
+    },
+    "Ship" : {
+
+    },
+    "Ship Anyway" : {
+
+    },
+    "Ship By" : {
+
+    },
+    "Ship It…" : {
+
+    },
+    "Ship Plan" : {
+
+    },
+    "Shipped %@" : {
+
+    },
+    "Shipped, last %lld days" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Shipped, last %lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Shipped, last %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Shortcuts you'll pay for later show up here. Flag an issue as Tech Debt on its page, or a plan's task from its right-click menu." : {
+
+    },
+    "Show" : {
+
+    },
+    "Show %@ plans" : {
+
+    },
+    "Show All" : {
+
+    },
+    "Show decisions that were replaced or withdrawn" : {
+
+    },
+    "Show Inspector" : {
+
+    },
+    "Show one project's plans" : {
+
+    },
+    "Show Replaced and Withdrawn" : {
+
+    },
+    "Show Resolved" : {
+
+    },
+    "Show Resolved and Done" : {
+
+    },
+    "Show resolved issues, or only tech debt" : {
+
+    },
+    "Show tech debt that's been paid off" : {
+
+    },
+    "Show the New Version" : {
+
+    },
+    "Show Today" : {
+
+    },
+    "Showing %@ plans" : {
+
+    },
+    "Shows it in the Tech Debt list too." : {
+
+    },
+    "Sign in to iCloud in System Settings to sync." : {
+
+    },
+    "Skip" : {
+
+    },
+    "Some required sections are still empty" : {
+
+    },
+    "Sort" : {
+
+    },
+    "Sort By" : {
+
+    },
+    "Sort Capture" : {
+
+    },
+    "Sort Notes" : {
+
+    },
+    "Sort Notes By" : {
+
+    },
+    "Sort Tasks" : {
+
+    },
+    "Sort Tasks By" : {
+
+    },
+    "Sorted manually: drag notes to reorder them" : {
+
+    },
+    "Sorted manually: drag tasks to reorder them" : {
+
+    },
+    "Spotlight" : {
+
+    },
+    "Stage" : {
+
+    },
+    "stale" : {
+
+    },
+    "Start" : {
+
+    },
+    "Start a plan when a feature or version needs a shape: what you're building, why, and what done means. Templates get you past the blank page (⇧⌘P)." : {
+
+    },
+    "Start Building" : {
+
+    },
+    "Start building this phase" : {
+
+    },
+    "Start Phase" : {
+
+    },
+    "Start Shaping" : {
+
+    },
+    "Start the day on one screen, and get anywhere from the keyboard." : {
+
+    },
+    "Start Today's Note" : {
+
+    },
+    "Start Your First Project" : {
+
+    },
+    "Starts" : {
+
+    },
+    "Starts the next time you open NorthTrace" : {
+
+    },
+    "Status" : {
+
+    },
+    "Stays in NorthTrace only" : {
+
+    },
+    "Stop Sharing" : {
+
+    },
+    "Stops the next time you open NorthTrace" : {
+
+    },
+    "Submission Actions" : {
+
+    },
+    "Submitted" : {
+
+    },
+    "Sync is off" : {
+
+    },
+    "Sync is off while NorthTrace is being tested" : {
+
+    },
+    "Sync Now" : {
+
+    },
+    "Sync with iCloud" : {
+
+    },
+    "Sync with Reminders" : {
+
+    },
+    "Sync with Reminders on this Mac" : {
+
+    },
+    "Sync with Reminders on this Mac?" : {
+
+    },
+    "Syncing with iCloud" : {
+
+    },
+    "Tag name" : {
+
+    },
+    "Tags" : {
+
+    },
+    "Target %@" : {
+
+    },
+    "Target %@, passed" : {
+
+    },
+    "Target and References" : {
+
+    },
+    "Target Date" : {
+
+    },
+    "Target date passed" : {
+
+    },
+    "Target Ship Date" : {
+
+    },
+    "Task" : {
+
+    },
+    "Task Health" : {
+
+    },
+    "Task title" : {
+
+    },
+    "Tasks" : {
+
+    },
+    "Tasks are the things you mean to do. Make one with New Task, or turn a checklist item in a note into a task." : {
+
+    },
+    "Tasks due in the next 7 days show here. Give a task a due date to plan ahead." : {
+
+    },
+    "Tasks you choose appear in a Reminders list called “%@”, and stay in step with it." : {
+
+    },
+    "Tech debt" : {
+
+    },
+    "Tech Debt" : {
+
+    },
+    "Tech Debt Only" : {
+
+    },
+    "Tech Stack" : {
+
+    },
+    "Template" : {
+
+    },
+    "Text" : {
+
+    },
+    "The %lld issues it resolved stay, and so does its plan." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "The issue it resolved stays, and so does its plan."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "The %lld issues it resolved stay, and so does its plan."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "The architecture to reach for." : {
+
+    },
+    "The capture moves to the Trash once it's sorted, so you can still restore it. Edit ▸ Undo takes the whole step back." : {
+
+    },
+    "The connector’s token isn’t available" : {
+
+    },
+    "The Default applies to plans that don't pick a Constitution." : {
+
+    },
+    "The Default can't go to the Trash" : {
+
+    },
+    "The Dev module is optional, for people who build software. Start a build plan for the next feature (⇧⌘P); when a version is ready for the App Store, start a release (⇧⌘R). Dev Home then shows the whole path from idea to release." : {
+
+    },
+    "The event goes in the NorthTrace calendar with the task's title. The task's due date becomes the event's start, and Add to Calendar turns on." : {
+
+    },
+    "The file couldn't be added" : {
+
+    },
+    "The four sections" : {
+
+    },
+    "The notes you changed most recently" : {
+
+    },
+    "The reports on this Mac are removed. This can't be undone." : {
+
+    },
+    "The rules a coding agent follows on your projects. Write them once; Grok reads them every time." : {
+
+    },
+    "The setup holds your secret token, so don’t share it. After making a new token, copy and run the setup again." : {
+
+    },
+    "The task appears at its due date in the NorthTrace calendar. Moving the event there moves the due date here." : {
+
+    },
+    "The task appears in the NorthTrace list in Reminders, on all your devices. Ticking it off there completes it here." : {
+
+    },
+    "The token couldn’t be read from the Keychain (error %@)." : {
+
+    },
+    "The Trash Is Empty" : {
+
+    },
+    "Theme" : {
+
+    },
+    "Things you delete wait here for %lld days, so you can put them back." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Things you delete wait here for %lld day, so you can put them back."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Things you delete wait here for %lld days, so you can put them back."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "This calendar can't be changed" : {
+
+    },
+    "This is in the Trash." : {
+
+    },
+    "This item was removed. Choose another from the list." : {
+
+    },
+    "This list is being rebuilt for NorthTrace. Your items are safe in the library." : {
+
+    },
+    "This note changed on %@ while you were typing here." : {
+
+    },
+    "This note couldn't be saved. NorthTrace tries again as you keep typing." : {
+
+    },
+    "This note isn't available" : {
+
+    },
+    "This phase has already started" : {
+
+    },
+    "Tick every Done-when line and finish the phase's tasks first" : {
+
+    },
+    "Ticket" : {
+
+    },
+    "Title" : {
+
+    },
+    "To add a task, open it and turn on Add to Calendar; it needs a due date. NorthTrace never changes your other calendars." : {
+
+    },
+    "To send a task, open it and turn on Send to Reminders. NorthTrace never reads or changes your other Reminders lists." : {
+
+    },
+    "To Sort" : {
+
+    },
+    "Today" : {
+
+    },
+    "Today shows what's due and what's overdue, and opens Today's Note, a fresh note for each day." : {
+
+    },
+    "Today, and finding anything" : {
+
+    },
+    "Today's Note" : {
+
+    },
+    "Try turning it off and on again. If it still doesn't answer, restart your Mac." : {
+
+    },
+    "Type" : {
+
+    },
+    "Type [[ and part of a note's title to link to it. The link keeps working when you rename the note." : {
+
+    },
+    "Type a command or search…" : {
+
+    },
+    "Type a due date the way you'd say it: \"tomorrow\", \"friday 3pm\", \"in 3 days\"." : {
+
+    },
+    "Type a few words to search every task and note: titles, text, details, projects and tags. Words can be in any order." : {
+
+    },
+    "Unanswered Questions" : {
+
+    },
+    "Uncheck Item" : {
+
+    },
+    "Undo" : {
+
+    },
+    "Undo (⌘Z)" : {
+
+    },
+    "Unfinished Phases" : {
+
+    },
+    "Unfinished Tasks" : {
+
+    },
+    "Unlink" : {
+
+    },
+    "Unlink from Note" : {
+
+    },
+    "Unlink Issue" : {
+
+    },
+    "Unlink Note" : {
+
+    },
+    "Unlink Task" : {
+
+    },
+    "Unlink this issue" : {
+
+    },
+    "Unlink this note from the plan" : {
+
+    },
+    "Unpin" : {
+
+    },
+    "Unpin Note" : {
+
+    },
+    "Untitled" : {
+
+    },
+    "Untitled Decision" : {
+
+    },
+    "Untitled Issue" : {
+
+    },
+    "Untitled Note" : {
+
+    },
+    "Untitled Phase" : {
+
+    },
+    "Untitled Plan" : {
+
+    },
+    "Untitled Project" : {
+
+    },
+    "Untitled Task" : {
+
+    },
+    "Upcoming" : {
+
+    },
+    "URL" : {
+
+    },
+    "Use Calendar on this Mac" : {
+
+    },
+    "Use this if a setup was shared by mistake." : {
+
+    },
+    "Version" : {
+
+    },
+    "Versions you mark released show up here with their What's New." : {
+
+    },
+    "Waiting for iCloud" : {
+
+    },
+    "Welcome to NorthTrace" : {
+
+    },
+    "What a Constitution is, and how to write one" : {
+
+    },
+    "What broke, or what needs fixing?" : {
+
+    },
+    "What changed for people using the app, in their words" : {
+
+    },
+    "What changed under the hood, migration notes, things to watch" : {
+
+    },
+    "What did you decide?" : {
+
+    },
+    "What do you need to do?" : {
+
+    },
+    "What I'm building" : {
+
+    },
+    "What it is" : {
+
+    },
+    "What this phase delivers, in plain words" : {
+
+    },
+    "What was decided?" : {
+
+    },
+    "What worked, what didn't, what you'd do differently…" : {
+
+    },
+    "What You Changed" : {
+
+    },
+    "What you changed, or what you replied" : {
+
+    },
+    "What you write under a plan's Learnings shows up here." : {
+
+    },
+    "What's New" : {
+
+    },
+    "When" : {
+
+    },
+    "Where" : {
+
+    },
+    "Why" : {
+
+    },
+    "Why this path over the others?" : {
+
+    },
+    "with %lld items" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "with %lld item"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "with %lld items"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Withdraw Decision" : {
+
+    },
+    "Work turned up after its checkpoint" : {
+
+    },
+    "Write a line for each plan in this release" : {
+
+    },
+    "Write a line like >tomorrow call Sam and NorthTrace offers to make it a task. Nothing is made until you say so." : {
+
+    },
+    "Write rich text with pictures, or plain Markdown styled as you type." : {
+
+    },
+    "Write the goal and Done when to start this phase." : {
+
+    },
+    "Write the phase's goal and Done when first" : {
+
+    },
+    "Writer Mode" : {
+
+    },
+    "Writer Mode: a narrower column for distraction-free writing (⌘\\)" : {
+
+    },
+    "Writing it well" : {
+
+    },
+    "You can fill in What and Why later; the plan needs them, and Done when, before it starts building." : {
+
+    },
+    "You can undo this, or restore it from the Trash for %lld days." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "You can undo this, or restore it from the Trash for %lld day."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "You can undo this, or restore it from the Trash for %lld days."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "You're all caught up: no task is past its due date." : {
+
+    },
+    "You're all clear: nothing is due today." : {
+
+    },
+    "You're ready" : {
+
+    },
+    "Your Constitutions" : {
+
+    },
+    "Your Dev Home" : {
+
+    },
+    "Your events appear in NorthTrace's Calendar and Today. Tasks you add to Calendar appear in a calendar called “%@”, and stay in step with it." : {
+
+    },
+    "Your Fix" : {
+
+    },
+    "Your notes and tasks are kept on this Mac only." : {
+
+    },
+    "Your notes, tasks and projects can be found from Spotlight (⌘Space) by their titles, projects and tags. Turn this on to find notes by their words too. Spotlight's index stays on this Mac." : {
+
+    },
+    "Your notes, tasks and projects in one place, linked together." : {
+
+    },
+    "Your text is replaced with a line for each build plan in this release. Undo brings it back." : {
+
+    }
+  },
+  "version" : "1.3"
+}

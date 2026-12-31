@@ -1,0 +1,899 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "- A decision (or a new plan) is written up.\n- Learnings captured; prototype code discarded or promoted." : {
+
+    },
+    "- A missed caller\n- Behaviour drifting\n- Hard to roll back" : {
+
+    },
+    "- Any other affected code paths?\n- Do we need a migration or a hotfix?" : {
+
+    },
+    "- Data migration considerations?\n- Backwards compatibility?\n- Edge cases?" : {
+
+    },
+    "- Feature creep\n- Interactions with existing code" : {
+
+    },
+    "- Prototype code reaching production by accident" : {
+
+    },
+    "- Risk of breaking changes?\n- Gaps in test coverage?\n- Rollout plan?" : {
+
+    },
+    "- Root cause found and fixed.\n- Regression test added.\n- No related issues open." : {
+
+    },
+    "- The fix introduces a new bug\n- Related symptoms not addressed" : {
+
+    },
+    "- The new shape is in place.\n- Callers moved over.\n- Old code removed." : {
+
+    },
+    "- Usable end to end.\n- Tests cover the main path.\n- No known regressions." : {
+
+    },
+    "- Which questions must be answered to unblock the next plan?" : {
+
+    },
+    "%@ (from %@)" : {
+      "comment" : "Title of the copy saved when a note changed on another device. First: note title; second: device name.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ (from %2$@)"
+          }
+        }
+      }
+    },
+    "%@ copy" : {
+      "comment" : "Title of a duplicated note. The argument is the original title.\nTitle of a duplicated task. The argument is the original title."
+    },
+    "%lld critical issues" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld critical issue"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld critical issues"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld days past its target date" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld day past its target date"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld days past its target date"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld high-severity issues" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld high-severity issue"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld high-severity issues"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld of %lld checked" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld checked"
+          }
+        }
+      }
+    },
+    "%lld open issues" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld open issue"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld open issues"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld open questions" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld open question"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld open questions"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld tasks left" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld task left"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld tasks left"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "A newer decision took its place. Kept as history." : {
+
+    },
+    "Actions" : {
+
+    },
+    "Add Tag" : {
+
+    },
+    "Age rating" : {
+
+    },
+    "All Tasks" : {
+
+    },
+    "All tests pass" : {
+
+    },
+    "another device" : {
+
+    },
+    "App icon (all sizes)" : {
+
+    },
+    "App ID and bundle ID registered" : {
+
+    },
+    "App Privacy label still accurate" : {
+
+    },
+    "App Privacy nutrition label" : {
+
+    },
+    "App Review rejection" : {
+
+    },
+    "App Review: Guideline %@" : {
+
+    },
+    "App Review: Guidelines %@" : {
+
+    },
+    "Approved" : {
+
+    },
+    "Beta" : {
+
+    },
+    "Blank" : {
+
+    },
+    "Blockers" : {
+
+    },
+    "Brainstorm" : {
+
+    },
+    "Bug Fix" : {
+
+    },
+    "build %@" : {
+
+    },
+    "Build number bumped" : {
+
+    },
+    "Build Plan" : {
+
+    },
+    "Build Plans" : {
+
+    },
+    "Building" : {
+
+    },
+    "C" : {
+      "comment" : "Critical severity, one letter"
+    },
+    "Calendar" : {
+
+    },
+    "Capture" : {
+
+    },
+    "Comments" : {
+      "comment" : "Section added at the end of an imported Markdown note to keep its Helix comments"
+    },
+    "Completed Dev Tasks" : {
+
+    },
+    "Compose" : {
+
+    },
+    "Context" : {
+
+    },
+    "Contrast check" : {
+
+    },
+    "Critical" : {
+
+    },
+    "Current" : {
+
+    },
+    "Daily Report" : {
+
+    },
+    "Date Created" : {
+
+    },
+    "Date Edited" : {
+
+    },
+    "Decided and still followed. Every new decision starts here." : {
+
+    },
+    "Decisions" : {
+
+    },
+    "Decisions Made" : {
+
+    },
+    "Default" : {
+
+    },
+    "Describe the scope in plain language. What will exist that doesn't exist today?" : {
+
+    },
+    "Dev Home" : {
+
+    },
+    "Done" : {
+
+    },
+    "Done when" : {
+
+    },
+    "Dropped, with nothing in its place. Kept as history." : {
+
+    },
+    "Due Date" : {
+
+    },
+    "Dynamic Type at accessibility sizes" : {
+
+    },
+    "Export compliance answered" : {
+
+    },
+    "Feature" : {
+
+    },
+    "Fill In %@" : {
+
+    },
+    "Fill in What, Why and Done when to start building." : {
+
+    },
+    "Finish Hardening (%lld of %lld)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Finish Hardening (%1$lld of %2$lld)"
+          }
+        }
+      }
+    },
+    "Finish Phase" : {
+
+    },
+    "Finish Phase %lld" : {
+
+    },
+    "Finish the tasks, then move to Hardening to test and polish." : {
+
+    },
+    "First Release" : {
+
+    },
+    "Fix verified on TestFlight" : {
+
+    },
+    "Flagged" : {
+
+    },
+    "Go To" : {
+
+    },
+    "H" : {
+      "comment" : "High severity, one letter"
+    },
+    "Hardening" : {
+
+    },
+    "High" : {
+
+    },
+    "High ‼️" : {
+
+    },
+    "Hotfix" : {
+
+    },
+    "Idea" : {
+
+    },
+    "In effect" : {
+
+    },
+    "In Review" : {
+
+    },
+    "In review for %lld days" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "In review for %lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "In review for %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Inspiration" : {
+
+    },
+    "Internal Notes" : {
+
+    },
+    "Investigating" : {
+
+    },
+    "Issue" : {
+
+    },
+    "Issues" : {
+
+    },
+    "Known trade-offs, assumptions, or things that could derail this." : {
+
+    },
+    "L" : {
+      "comment" : "Low severity, one letter"
+    },
+    "Light + dark in 2–3 themes" : {
+
+    },
+    "Low" : {
+
+    },
+    "Low ⚠️" : {
+
+    },
+    "M" : {
+      "comment" : "Medium severity, one letter"
+    },
+    "Manually" : {
+
+    },
+    "Mark Phase %lld Done" : {
+
+    },
+    "Markdown" : {
+
+    },
+    "Medium" : {
+
+    },
+    "Medium❗️" : {
+
+    },
+    "Metadata Rejected" : {
+
+    },
+    "Move to Folder" : {
+
+    },
+    "Move to Hardening" : {
+
+    },
+    "Move to Project" : {
+
+    },
+    "Move to Trash" : {
+
+    },
+    "Name, subtitle, description and keywords" : {
+
+    },
+    "New Folder" : {
+
+    },
+    "New Note" : {
+
+    },
+    "New Project" : {
+
+    },
+    "New Task" : {
+
+    },
+    "Next: %@" : {
+
+    },
+    "No open Critical/High issues" : {
+
+    },
+    "NorthTrace can't reach the folder where it keeps your data. This usually means the app wasn't installed or signed completely. Delete NorthTrace and install it again; your iCloud data isn't affected." : {
+
+    },
+    "NorthTrace Couldn't Open Your Data" : {
+
+    },
+    "Note" : {
+
+    },
+    "Notes" : {
+
+    },
+    "Nothing is due today." : {
+
+    },
+    "Nothing was closed out yesterday." : {
+
+    },
+    "Open" : {
+
+    },
+    "open %lld days" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "open %lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "open %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Open questions" : {
+
+    },
+    "Overdue" : {
+
+    },
+    "Overdue by %lld days" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Overdue by %lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Overdue by %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Paused" : {
+
+    },
+    "Performance check (Instruments)" : {
+
+    },
+    "Picture" : {
+
+    },
+    "Pictures" : {
+
+    },
+    "Preparing" : {
+
+    },
+    "Pricing and availability" : {
+
+    },
+    "Priority" : {
+
+    },
+    "Problem Report" : {
+
+    },
+    "Projects" : {
+
+    },
+    "Ready to ship: choose Ship It…" : {
+
+    },
+    "Ready to Submit" : {
+
+    },
+    "Refactor" : {
+
+    },
+    "Rejected" : {
+
+    },
+    "Rejected by App Review" : {
+
+    },
+    "Rejected by App Review: fix and resubmit" : {
+
+    },
+    "Rejected under %@" : {
+
+    },
+    "Rejected under %@: fix and resubmit" : {
+
+    },
+    "Released" : {
+
+    },
+    "released %@" : {
+
+    },
+    "Releases" : {
+
+    },
+    "Reopen if more work turns up." : {
+
+    },
+    "Replaced" : {
+
+    },
+    "Request expedited review (optional)" : {
+
+    },
+    "Resolved" : {
+
+    },
+    "Resolved Issues" : {
+
+    },
+    "Resume Building" : {
+
+    },
+    "Resume when you're unblocked." : {
+
+    },
+    "Review notes (and demo account, if sign-in is needed)" : {
+
+    },
+    "Rich text" : {
+
+    },
+    "Risks" : {
+
+    },
+    "Scope of the new feature. Which screens, models and data flows are involved?" : {
+
+    },
+    "Screenshots for every required device size" : {
+
+    },
+    "Screenshots updated if the UI changed" : {
+
+    },
+    "Search" : {
+
+    },
+    "Shaping" : {
+
+    },
+    "Ship It" : {
+
+    },
+    "Shipped" : {
+
+    },
+    "Shipped Plans" : {
+
+    },
+    "Ships %@" : {
+
+    },
+    "Ships in %lld days" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Ships in %lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Ships in %lld days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Ships today" : {
+
+    },
+    "Ships tomorrow" : {
+
+    },
+    "Spike" : {
+
+    },
+    "Start Building" : {
+
+    },
+    "Start Phase" : {
+
+    },
+    "Start Phase %lld" : {
+
+    },
+    "Start Shaping" : {
+
+    },
+    "Start shaping when you're ready to write down what and why." : {
+
+    },
+    "Support URL and privacy policy URL" : {
+
+    },
+    "target %@" : {
+
+    },
+    "Task" : {
+
+    },
+    "Tasks" : {
+
+    },
+    "Tech Debt" : {
+
+    },
+    "Tech stack, framework, relevant file paths, existing patterns to follow…" : {
+
+    },
+    "TestFlight build tested on device" : {
+
+    },
+    "TestFlight regression pass" : {
+
+    },
+    "The impact: data loss, a crash, a blocked workflow? How serious, and who's affected?" : {
+
+    },
+    "The problem this solves for people. What breaks if we skip it?" : {
+
+    },
+    "The question being answered. This produces learning, not a shipped feature." : {
+
+    },
+    "The specific bug, how to reproduce it, and how you'll fix it." : {
+
+    },
+    "Title" : {
+
+    },
+    "Today" : {
+
+    },
+    "Today's Focus" : {
+
+    },
+    "Today's Note" : {
+
+    },
+    "Trash" : {
+
+    },
+    "Untitled decision" : {
+
+    },
+    "Untitled Decision" : {
+
+    },
+    "Untitled Dev task" : {
+
+    },
+    "Untitled issue" : {
+
+    },
+    "Untitled Issue" : {
+
+    },
+    "Untitled Note" : {
+
+    },
+    "Untitled plan" : {
+
+    },
+    "Untitled Plan" : {
+
+    },
+    "Untitled Project" : {
+
+    },
+    "Untitled task" : {
+
+    },
+    "Untitled Task" : {
+
+    },
+    "Upcoming" : {
+
+    },
+    "Update" : {
+
+    },
+    "Urgent 🚨" : {
+
+    },
+    "Version and build number bumped" : {
+
+    },
+    "VoiceOver pass" : {
+
+    },
+    "Welcome to NorthTrace" : {
+
+    },
+    "What does shipped actually mean? Be specific enough that you'll know when you're done." : {
+
+    },
+    "What don't you know yet? What needs a decision before you can proceed?" : {
+
+    },
+    "What I'm building" : {
+
+    },
+    "What problem does this solve? What breaks if you skip it?" : {
+
+    },
+    "What's New" : {
+
+    },
+    "What's New written" : {
+
+    },
+    "Which module or pattern is changing, and what the new shape looks like." : {
+
+    },
+    "Why" : {
+
+    },
+    "Why the current shape is a problem: speed, coupling, upkeep, or blocking future work." : {
+
+    },
+    "Why this needs investigating before committing to a plan. What does guessing wrong cost?" : {
+
+    },
+    "Withdrawn" : {
+
+    },
+    "Work through the hardening checklist, then ship." : {
+
+    },
+    "Write the Spec for Phase %lld" : {
+
+    },
+    "Yesterday's Wins" : {
+
+    },
+    "Your data hasn't been changed or deleted. Quit NorthTrace and open it again. If this keeps happening, keep the details below for support." : {
+
+    }
+  },
+  "version" : "1.0"
+}

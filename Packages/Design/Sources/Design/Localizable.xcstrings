@@ -1,0 +1,121 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@. %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@. %2$@"
+          }
+        }
+      }
+    },
+    "Alucard · Dracula" : {
+
+    },
+    "Arctic slate and frost blue; muted and orderly." : {
+
+    },
+    "Atom's balanced soft greys with a calm blue." : {
+
+    },
+    "Canvas" : {
+
+    },
+    "Card" : {
+
+    },
+    "Catppuccin" : {
+
+    },
+    "Chrome" : {
+
+    },
+    "Clean white and charcoal with Apple's system blue — feels native." : {
+
+    },
+    "Crisp white and deep navy, as on github.com." : {
+
+    },
+    "Dark" : {
+
+    },
+    "Deep indigo nights with a soft periwinkle glow." : {
+
+    },
+    "Default" : {
+
+    },
+    "Default Light · Default Dark" : {
+
+    },
+    "Detail" : {
+
+    },
+    "Dracula" : {
+
+    },
+    "Elevated" : {
+
+    },
+    "GitHub" : {
+
+    },
+    "GitHub Light · GitHub Dark" : {
+
+    },
+    "Latte · Mocha" : {
+
+    },
+    "Light" : {
+
+    },
+    "List" : {
+
+    },
+    "Nord" : {
+
+    },
+    "One" : {
+
+    },
+    "One Light · One Dark" : {
+
+    },
+    "Purple-grey night with vivid purple accents." : {
+
+    },
+    "Row" : {
+
+    },
+    "Sidebar" : {
+
+    },
+    "Snow Storm · Polar Night" : {
+
+    },
+    "Solarized" : {
+
+    },
+    "Solarized Light · Solarized Dark" : {
+
+    },
+    "Soothing pastel latte and mocha with mauve." : {
+
+    },
+    "Tokyo Night" : {
+
+    },
+    "Tokyo Night Day · Tokyo Night" : {
+
+    },
+    "Warm cream and deep teal, tuned for long reading." : {
+
+    },
+    "Xcode" : {
+
+    }
+  },
+  "version" : "1.0"
+}

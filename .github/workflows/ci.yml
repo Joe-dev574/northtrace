@@ -1,0 +1,72 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  packages:
+    name: ${{ matrix.package }}
+    runs-on: xcode-27
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [Design, Core, Editor, Connector]
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Select newest Xcode
+        run: |
+          python3 - <<'PY'
+          import glob, os, plistlib, re
+
+          candidates = []
+          for app in glob.glob("/Applications/Xcode*.app"):
+              info = os.path.join(app, "Contents", "Info.plist")
+              if not os.path.isfile(info):
+                  continue
+              with open(info, "rb") as f:
+                  version = plistlib.load(f).get("CFBundleShortVersionString", "")
+              numbers = tuple(int(n) for n in re.findall(r"\d+", version))
+              numbers = (numbers + (0, 0, 0))[:3]
+              preview = bool(re.search(r"beta|release.candidate|rc", os.path.basename(app), re.I))
+              candidates.append(((numbers, not preview), app))
+
+          if not candidates:
+              raise SystemExit("No Xcode installation found")
+          _, selected = max(candidates)
+          with open(os.environ["GITHUB_ENV"], "a") as f:
+              f.write("DEVELOPER_DIR=" + selected + "/Contents/Developer\n")
+          print("Selected", selected)
+          PY
+
+      - name: Show toolchain versions
+        run: |
+          xcodebuild -version
+          swift --version
+
+      - name: Build ${{ matrix.package }}
+        working-directory: Packages/${{ matrix.package }}
+        run: swift build
+
+      - name: Test ${{ matrix.package }}
+        working-directory: Packages/${{ matrix.package }}
+        run: swift test

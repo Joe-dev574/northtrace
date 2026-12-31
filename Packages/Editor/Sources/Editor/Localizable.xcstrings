@@ -1,0 +1,178 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%lld Columns" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld Column"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld Columns"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Add Comment…" : {
+
+    },
+    "Add Link" : {
+
+    },
+    "Add Link…" : {
+
+    },
+    "Add Picture" : {
+
+    },
+    "Address" : {
+
+    },
+    "Attach" : {
+
+    },
+    "Attach File…" : {
+
+    },
+    "Body" : {
+
+    },
+    "Bold" : {
+
+    },
+    "Bulleted List" : {
+
+    },
+    "Check" : {
+
+    },
+    "Checklist" : {
+
+    },
+    "Code" : {
+
+    },
+    "Code Block" : {
+
+    },
+    "Comment" : {
+
+    },
+    "Done" : {
+
+    },
+    "Edit Comment…" : {
+
+    },
+    "Format" : {
+
+    },
+    "Heading" : {
+
+    },
+    "Highlight" : {
+
+    },
+    "Insert" : {
+
+    },
+    "Insert Date" : {
+
+    },
+    "Insert Picture…" : {
+
+    },
+    "Insert Table" : {
+
+    },
+    "Italic" : {
+
+    },
+    "Link" : {
+
+    },
+    "Link to a Note" : {
+
+    },
+    "Link to Note" : {
+
+    },
+    "Links" : {
+
+    },
+    "List" : {
+
+    },
+    "Lists" : {
+
+    },
+    "Monospaced" : {
+
+    },
+    "No List" : {
+
+    },
+    "Numbered List" : {
+
+    },
+    "Off" : {
+
+    },
+    "On" : {
+
+    },
+    "Paragraph Style" : {
+
+    },
+    "Picture" : {
+
+    },
+    "Quote" : {
+
+    },
+    "Remove Comment" : {
+
+    },
+    "Remove Highlight" : {
+
+    },
+    "Remove Link" : {
+
+    },
+    "Remove Picture" : {
+
+    },
+    "Strikethrough" : {
+
+    },
+    "Subheading" : {
+
+    },
+    "Table" : {
+
+    },
+    "Text" : {
+
+    },
+    "This picture is still on its way from iCloud." : {
+
+    },
+    "Title" : {
+
+    },
+    "Underline" : {
+
+    }
+  },
+  "version" : "1.0"
+}

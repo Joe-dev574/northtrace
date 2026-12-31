@@ -1,0 +1,668 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "%lld build plans" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld build plan"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld build plans"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld Constitutions" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Constitution"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Constitutions"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld decisions" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld decision"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld decisions"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld due today" : {
+
+    },
+    "%lld due today, %lld overdue" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld due today, %2$lld overdue"
+          }
+        }
+      }
+    },
+    "%lld help pages" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld help page"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld help pages"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld issues" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld issue"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld issues"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld notes" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld note"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld notes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld of %lld done" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld done"
+          }
+        }
+      }
+    },
+    "%lld overdue" : {
+
+    },
+    "%lld projects" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld project"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld projects"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld releases" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld release"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld releases"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld tasks" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld task"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld tasks"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "A deleted capture waits in the Trash on your Mac for 7 days." : {
+
+    },
+    "Active Plans" : {
+
+    },
+    "Add" : {
+
+    },
+    "Add a link" : {
+
+    },
+    "Add from Photos" : {
+
+    },
+    "All clear: no rejections, urgent issues or overdue dates." : {
+
+    },
+    "Alternatives" : {
+
+    },
+    "App Review" : {
+
+    },
+    "Archived" : {
+
+    },
+    "Build %@, submitted %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Build %1$@, submitted %2$@"
+          }
+        }
+      }
+    },
+    "Build Plan" : {
+
+    },
+    "Build Plans" : {
+
+    },
+    "Build plans, issues, decisions and releases made on your Mac show up here. The Dev tools are optional." : {
+
+    },
+    "Buy once: Premium unlocks every iPhone and iPad signed in to your Apple Account. The Mac app stays free." : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Capture" : {
+
+    },
+    "Capture ${text} as ${kind}" : {
+
+    },
+    "Capture an idea, issue, inspiration or note the moment it comes. It waits for you on the Mac." : {
+
+    },
+    "Capturing on iPhone and iPad comes with NorthTrace Premium. Open NorthTrace to get it, or to restore a purchase." : {
+
+    },
+    "Change Due Date" : {
+
+    },
+    "Checklist" : {
+
+    },
+    "Choose something in the list to read it here." : {
+
+    },
+    "Clear Due Date" : {
+
+    },
+    "Complete" : {
+
+    },
+    "Complete Task" : {
+
+    },
+    "Constitution" : {
+
+    },
+    "Constitutions" : {
+
+    },
+    "Constraints" : {
+
+    },
+    "Conventions" : {
+
+    },
+    "Date" : {
+
+    },
+    "Decided" : {
+
+    },
+    "Decision" : {
+
+    },
+    "Decisions" : {
+
+    },
+    "Delete Capture" : {
+
+    },
+    "Details" : {
+
+    },
+    "Dev" : {
+
+    },
+    "Dev at a Glance" : {
+
+    },
+    "Done" : {
+
+    },
+    "Due" : {
+
+    },
+    "Due Today" : {
+
+    },
+    "Edited %@" : {
+
+    },
+    "Flagged" : {
+
+    },
+    "Folder" : {
+
+    },
+    "Good afternoon" : {
+
+    },
+    "Good evening" : {
+
+    },
+    "Good morning" : {
+
+    },
+    "Guidelines: %@" : {
+
+    },
+    "Help" : {
+
+    },
+    "Idea" : {
+
+    },
+    "Inspiration" : {
+
+    },
+    "Issue" : {
+
+    },
+    "Issues" : {
+
+    },
+    "Kind" : {
+
+    },
+    "Learnings" : {
+
+    },
+    "Linked" : {
+
+    },
+    "Linked Notes" : {
+
+    },
+    "Links" : {
+
+    },
+    "Logged" : {
+
+    },
+    "Needs Attention" : {
+
+    },
+    "New Task" : {
+
+    },
+    "Next" : {
+
+    },
+    "Next: %@" : {
+
+    },
+    "No Dev Items Yet" : {
+
+    },
+    "No due date" : {
+
+    },
+    "No note for today yet. Open Today's Note on your Mac to start one." : {
+
+    },
+    "NorthTrace couldn't open your library. Open NorthTrace to see why." : {
+
+    },
+    "NorthTrace Help" : {
+
+    },
+    "NorthTrace on iPhone and iPad" : {
+
+    },
+    "Not done" : {
+
+    },
+    "Note" : {
+
+    },
+    "Notes" : {
+
+    },
+    "Nothing Open" : {
+
+    },
+    "Nothing written yet. Write it in Settings ▸ Constitutions on your Mac." : {
+
+    },
+    "Open" : {
+
+    },
+    "Open Issues" : {
+
+    },
+    "Open Task" : {
+
+    },
+    "Open Tasks" : {
+
+    },
+    "Overdue" : {
+
+    },
+    "Phase" : {
+
+    },
+    "Phase %lld: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Phase %1$lld: %2$@"
+          }
+        }
+      }
+    },
+    "Phases" : {
+
+    },
+    "Picture" : {
+
+    },
+    "Pictures" : {
+
+    },
+    "Preferred Patterns" : {
+
+    },
+    "Progress" : {
+
+    },
+    "Project" : {
+
+    },
+    "Projects" : {
+
+    },
+    "Release" : {
+
+    },
+    "Releases" : {
+
+    },
+    "Remove Picture" : {
+
+    },
+    "Reopen" : {
+
+    },
+    "Reopen Task" : {
+
+    },
+    "Replaced By" : {
+
+    },
+    "Replaces" : {
+
+    },
+    "Resolution" : {
+
+    },
+    "Resolution: %@" : {
+
+    },
+    "Resolves" : {
+
+    },
+    "Save" : {
+
+    },
+    "Saved to Capture. It's waiting on your Mac." : {
+
+    },
+    "Saves an idea, issue, inspiration or note to NorthTrace. It waits in Capture on your Mac until you sort it." : {
+
+    },
+    "Search" : {
+
+    },
+    "Search and read everything you keep in NorthTrace on your Mac." : {
+
+    },
+    "Search every note, task, project and Dev item, and the help. Words can be in any order." : {
+
+    },
+    "Search Everything" : {
+
+    },
+    "See Today: what's due and what's late." : {
+
+    },
+    "Severity" : {
+
+    },
+    "Ship Date" : {
+
+    },
+    "Sort these in Capture on your Mac. Tap one to change it first." : {
+
+    },
+    "Stage" : {
+
+    },
+    "Status" : {
+
+    },
+    "Tags" : {
+
+    },
+    "Take Photo" : {
+
+    },
+    "Take the notes, tasks and projects from your Mac with you." : {
+
+    },
+    "Target" : {
+
+    },
+    "Task" : {
+
+    },
+    "Tasks" : {
+
+    },
+    "Tech Debt" : {
+
+    },
+    "Tech Stack" : {
+
+    },
+    "Text" : {
+
+    },
+    "The Default: plans that don't choose a Constitution follow this one." : {
+
+    },
+    "Today" : {
+
+    },
+    "Today's Note" : {
+
+    },
+    "Tomorrow" : {
+
+    },
+    "Untitled" : {
+
+    },
+    "Untitled Decision" : {
+
+    },
+    "Untitled Issue" : {
+
+    },
+    "Untitled Note" : {
+
+    },
+    "Untitled Plan" : {
+
+    },
+    "Untitled Project" : {
+
+    },
+    "Untitled Task" : {
+
+    },
+    "Upcoming" : {
+
+    },
+    "Use This Date" : {
+
+    },
+    "Waiting on your Mac" : {
+
+    },
+    "What needs doing?" : {
+
+    },
+    "What's New" : {
+
+    },
+    "What's on your mind?" : {
+
+    },
+    "Why" : {
+
+    },
+    "You're all clear: nothing is due today." : {
+
+    }
+  },
+  "version" : "1.0"
+}
